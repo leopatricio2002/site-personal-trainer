@@ -249,7 +249,7 @@ function Transformations() {
   quote: "Achei que nunca conseguiria manter consistência...",
   before: "95kg",
   after: "77kg",
-  image: "/images/transformação_homem.jpg"
+  image: "/images/transformacao_homem.jpg"
 },
 
 {
@@ -258,7 +258,7 @@ function Transformations() {
   quote: "Nunca me senti tão forte na vida...",
   before: "52kg",
   after: "60kg",
-  image: "/images/transformação_mulher.jpg"
+  image: "/images/transformacao_mulher.jpg"
 },
 
 {
@@ -267,7 +267,7 @@ function Transformations() {
   quote: "Trabalhava 12h por dia...",
   before: "28%",
   after: "14%",
-  image: "/images/transformação_homem2.png"
+  image: "/images/transformacao_homem2.png"
 }
   ];
   return (
